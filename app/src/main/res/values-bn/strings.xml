@@ -1,0 +1,17 @@
+<resources>
+    <string name="home">হোম</string>
+    <string name="movies">মুভি</string>
+    <string name="series">সিরিজ</string>
+    <string name="search">সার্চ</string>
+    <string name="library">লাইব্রেরি</string>
+    <string name="profile">প্রোফাইল</string>
+    <string name="no_server">এখনও কোনো কনটেন্ট নেই</string>
+    <string name="no_server_body">JKFlix সার্ভার এখনও তৈরি হয়নি। সার্ভার যুক্ত হলে মুভি ও সিরিজ এখানে দেখা যাবে।</string>
+    <string name="settings">সাজসজ্জা</string>
+    <string name="animation">অ্যানিমেশন</string>
+    <string name="intensity">রঙের তীব্রতা</string>
+    <string name="speed">অ্যানিমেশনের গতি</string>
+    <string name="stars">মহাকাশ ব্যাকগ্রাউন্ড</string>
+    <string name="search_hint">মুভি ও সিরিজ খুঁজুন</string>
+    <string name="version">সংস্করণ %1$s (প্রাথমিক)</string>
+</resources>

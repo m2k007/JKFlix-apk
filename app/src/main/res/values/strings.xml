@@ -1,0 +1,17 @@
+<resources>
+    <string name="home">Home</string>
+    <string name="movies">Movies</string>
+    <string name="series">Series</string>
+    <string name="search">Search</string>
+    <string name="library">Library</string>
+    <string name="profile">Profile</string>
+    <string name="no_server">No content yet</string>
+    <string name="no_server_body">The JKFlix server is not set up yet. Movies and series will appear here once it is connected.</string>
+    <string name="settings">Appearance</string>
+    <string name="animation">Animation</string>
+    <string name="intensity">Color intensity</string>
+    <string name="speed">Animation speed</string>
+    <string name="stars">Space background</string>
+    <string name="search_hint">Search movies and series</string>
+    <string name="version">Version %1$s (early build)</string>
+</resources>

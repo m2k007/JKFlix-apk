@@ -1,0 +1,17 @@
+<resources>
+    <string name="home">होम</string>
+    <string name="movies">मूवी</string>
+    <string name="series">सीरीज़</string>
+    <string name="search">खोज</string>
+    <string name="library">लाइब्रेरी</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="no_server">अभी कोई कंटेंट नहीं</string>
+    <string name="no_server_body">JKFlix सर्वर अभी तैयार नहीं है। सर्वर जुड़ने पर मूवी और सीरीज़ यहाँ दिखेंगी।</string>
+    <string name="settings">दिखावट</string>
+    <string name="animation">एनिमेशन</string>
+    <string name="intensity">रंग की तीव्रता</string>
+    <string name="speed">एनिमेशन की गति</string>
+    <string name="stars">अंतरिक्ष बैकग्राउंड</string>
+    <string name="search_hint">मूवी और सीरीज़ खोजें</string>
+    <string name="version">संस्करण %1$s (शुरुआती)</string>
+</resources>
