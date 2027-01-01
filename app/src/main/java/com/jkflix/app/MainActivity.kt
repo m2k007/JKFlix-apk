@@ -1,6 +1,12 @@
 package com.jkflix.app
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.Button
+import androidx.compose.material3.OutlinedTextField
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
@@ -98,6 +104,7 @@ private fun App() {
             ) {
                 Image(painterResource(R.drawable.logo), "JKFlix", Modifier.size(if (tab == Tab.Home) 200.dp else 88.dp).clip(RoundedCornerShape(24.dp)).argbBorder(24))
                 Text(stringResource(tab.label), color = Color.White, fontSize = 26.sp, fontWeight = FontWeight.Bold)
+                if (tab == Tab.Home || tab == Tab.Library) PlayCard()
                 if (tab == Tab.Profile) SettingsCard() else EmptyCard()
             }
             Dock(tab) { index = it.ordinal }
@@ -116,6 +123,31 @@ private fun EmptyCard() {
 }
 
 @Composable
+private fun PlayCard() {
+    val context = LocalContext.current
+    var link by rememberSaveable { mutableStateOf("") }
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            // Keeps access to the file so that the resume position stays useful.
+            runCatching { context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+            PlayerActivity.start(context, uri)
+        }
+    }
+    val valid = link.trim().startsWith("https://")
+
+    Column(Modifier.fillMaxWidth().glass().padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Button({ picker.launch(arrayOf("video/*")) }, Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.open_file))
+        }
+        OutlinedTextField(link, { link = it }, Modifier.fillMaxWidth(), singleLine = true,
+            label = { Text(stringResource(R.string.video_link)) })
+        Button({ PlayerActivity.start(context, Uri.parse(link.trim())) }, Modifier.fillMaxWidth(), enabled = valid) {
+            Text(stringResource(R.string.play_link))
+        }
+    }
+}
+
+@Composable
 private fun SettingsCard() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -128,7 +160,7 @@ private fun SettingsCard() {
         Toggle(R.string.stars, v.stars) { save(v.copy(stars = it)) }
         Level(R.string.intensity, v.intensity) { save(v.copy(intensity = it)) }
         Level(R.string.speed, v.speed) { save(v.copy(speed = it)) }
-        Text(stringResource(R.string.version, "0.1.0"), color = Color(0xFFCFCBE0), fontSize = 12.sp)
+        Text(stringResource(R.string.version, "0.2.0"), color = Color(0xFFCFCBE0), fontSize = 12.sp)
     }
 }
 

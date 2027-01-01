@@ -14,4 +14,8 @@
     <string name="stars">মহাকাশ ব্যাকগ্রাউন্ড</string>
     <string name="search_hint">মুভি ও সিরিজ খুঁজুন</string>
     <string name="version">সংস্করণ %1$s (প্রাথমিক)</string>
+    <string name="open_file">ফোন থেকে ভিডিও চালান</string>
+    <string name="video_link">ভিডিও লিংক (https)</string>
+    <string name="play_link">লিংক চালান</string>
+    <string name="play_error">ভিডিওটি চালানো গেল না</string>
 </resources>

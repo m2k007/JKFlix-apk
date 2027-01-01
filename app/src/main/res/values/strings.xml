@@ -14,4 +14,8 @@
     <string name="stars">Space background</string>
     <string name="search_hint">Search movies and series</string>
     <string name="version">Version %1$s (early build)</string>
+    <string name="open_file">Play a video from this phone</string>
+    <string name="video_link">Video link (https)</string>
+    <string name="play_link">Play link</string>
+    <string name="play_error">This video could not be played</string>
 </resources>

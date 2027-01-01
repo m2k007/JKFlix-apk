@@ -14,4 +14,8 @@
     <string name="stars">अंतरिक्ष बैकग्राउंड</string>
     <string name="search_hint">मूवी और सीरीज़ खोजें</string>
     <string name="version">संस्करण %1$s (शुरुआती)</string>
+    <string name="open_file">फ़ोन से वीडियो चलाएँ</string>
+    <string name="video_link">वीडियो लिंक (https)</string>
+    <string name="play_link">लिंक चलाएँ</string>
+    <string name="play_error">यह वीडियो नहीं चल सका</string>
 </resources>
